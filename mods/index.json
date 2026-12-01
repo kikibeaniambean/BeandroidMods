@@ -30,5 +30,13 @@
     "version": "1.0",
     "desc": "Lowers glass tint opacity to 8% for maximum wallpaper clarity.",
     "codeUrl": "https://raw.githubusercontent.com/kikibeaniambean/BeandroidMods/main/mods/glass-boost.js"
+  },
+  {
+    "id": "bog",
+    "name": "bog",
+    "author": "bog",
+    "version": "bog",
+    "desc": "bog",
+    "codeUrl": "https://raw.githubusercontent.com/kikibeaniambean/BeandroidMods/main/mods/bog.js"
   }
 ]
