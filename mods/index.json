@@ -5,6 +5,30 @@
     "author": "kikibeaniambean",
     "version": "1.0",
     "desc": "Adds a glowing neon accent drop-shadow pulse to the desktop clock.",
-    "codeUrl": "https://://githubusercontent.com/kikibeaniambean/BeandroidMods/main/mods/neon-pulse-clock.js"
+    "codeUrl": "https://://githubusercontent.com/neon-pulse-clock.js"
+  },
+  {
+    "id": "matrix-rain",
+    "name": "Matrix Code Rain",
+    "author": "kikibeaniambean",
+    "version": "1.0",
+    "desc": "Renders falling accent-colored Matrix glyphs behind your Liquid Glass cards.",
+    "codeUrl": "https://://githubusercontent.com/matrix-rain.js"
+  },
+  {
+    "id": "dvd-bounce",
+    "name": "Bouncing BOSP Badge",
+    "author": "kikibeaniambean",
+    "version": "1.0",
+    "desc": "Classic DVD screensaver bouncing Beandroid badge across your screen.",
+    "codeUrl": "https://://githubusercontent.com/dvd-bounce.js"
+  },
+  {
+    "id": "glass-boost",
+    "name": "Ultra-Clear Glass Boost",
+    "author": "kikibeaniambean",
+    "version": "1.0",
+    "desc": "Lowers glass tint opacity to 8% for maximum wallpaper clarity.",
+    "codeUrl": "https://://githubusercontent.com/glass-boost.js"
   }
 ]
